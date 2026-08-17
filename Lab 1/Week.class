@@ -1,0 +1,16 @@
+// Source code is decompiled from a .class file using FernFlower decompiler (from Intellij IDEA).
+public class Week {
+   public Week() {
+   }
+
+   public static void main(String[] var0) {
+      Day var1 = Day.WED;
+      System.out.println("Today:" + String.valueOf(var1));
+      if (var1 != Day.SAT && var1 != Day.SUN) {
+         System.out.println("Working day");
+      } else {
+         System.out.println("Weekend!");
+      }
+
+   }
+}
